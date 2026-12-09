@@ -19,9 +19,9 @@
   <!-- EN: I butchered someone up like an animal. -->
   <ButcheredHumanlikeCorpse.stages.I_butchered_humanlike.description>Я {PAWN_gender ? пустил : пустила} человека на мясо. Словно это было животное.</ButcheredHumanlikeCorpse.stages.I_butchered_humanlike.description>
   
-  <!-- Thought_Memory, null. Label: {PAWN}. LabelSocial: {PAWN}. Description: {PAWN} -->
+  <!-- Thought_MemorySocial, otherPawn=разделавший. Label: {0}(otherPawn.LabelShort), {1}(otherPawn) — БЕЗЫМЯННЫЕ. LabelSocial: {PAWN}, {OTHERPAWN}. Description: {PAWN}, {OTHERPAWN} -->
   <!-- EN: butchered humanlike corpse -->
-  <ButcheredHumanlikeCorpseOpinion.stages.butchered_humanlike_corpse.label>{OTHERPAWN_gender ? Разделал : Разделала} человека</ButcheredHumanlikeCorpseOpinion.stages.butchered_humanlike_corpse.label>
+  <ButcheredHumanlikeCorpseOpinion.stages.butchered_humanlike_corpse.label>{1_gender ? Разделал : Разделала} человека</ButcheredHumanlikeCorpseOpinion.stages.butchered_humanlike_corpse.label>
   
   <!-- Thought_Memory, null. Label: {PAWN}. LabelSocial: {PAWN}. Description: {PAWN} -->
   <!-- EN: catharsis -->

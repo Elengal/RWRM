@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
   
+  <!-- Thought_MemorySocial, otherPawn=отнявший. Label: {0}(otherPawn.LabelShort), {1}(otherPawn) — БЕЗЫМЯННЫЕ -->
   <!-- EN: drained my skills -->
-  <DrainedMySkills.stages.drained_my_skills.label>{PAWN_gender ? отнял : отняла} у меня навыки</DrainedMySkills.stages.drained_my_skills.label>
+  <DrainedMySkills.stages.drained_my_skills.label>{1_gender ? отнял : отняла} у меня навыки</DrainedMySkills.stages.drained_my_skills.label>
   
+  <!-- Thought_MemorySocial, otherPawn=проведший ритуал. Label: {0}(otherPawn.LabelShort), {1}(otherPawn) — БЕЗЫМЯННЫЕ -->
   <!-- EN: used me for psychic ritual -->
-  <UsedMeForPsychicRitual.stages.used_me_for_psychic_ritual.label>{PAWN_gender ? провёл : провела} на мне псионический ритуал</UsedMeForPsychicRitual.stages.used_me_for_psychic_ritual.label>
+  <UsedMeForPsychicRitual.stages.used_me_for_psychic_ritual.label>{1_gender ? провёл : провела} на мне псионический ритуал</UsedMeForPsychicRitual.stages.used_me_for_psychic_ritual.label>
   
 </LanguageData>

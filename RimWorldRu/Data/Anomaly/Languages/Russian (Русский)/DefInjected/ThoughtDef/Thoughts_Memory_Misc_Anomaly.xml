@@ -26,8 +26,9 @@
   <!-- EN: I can't believe it's finally over. -->
   <ClosedTheVoid.stages.closed_the_void.description>Неужели всё наконец позади?</ClosedTheVoid.stages.closed_the_void.description>
   
+  <!-- Thought_MemorySocial, otherPawn=закрывший. Label: {0}(otherPawn.LabelShort), {1}(otherPawn) — БЕЗЫМЯННЫЕ -->
   <!-- EN: closed the void -->
-  <ClosedTheVoidOpinion.stages.closed_the_void.label>{PAWN_gender ? закрыл : закрыла} пустоту</ClosedTheVoidOpinion.stages.closed_the_void.label>
+  <ClosedTheVoidOpinion.stages.closed_the_void.label>{1_gender ? закрыл : закрыла} пустоту</ClosedTheVoidOpinion.stages.closed_the_void.label>
   
   <!-- EN: unnatural darkness lifted -->
   <DarknessLifted.stages.unnatural_darkness_lifted.label>неестественная темнота отступила</DarknessLifted.stages.unnatural_darkness_lifted.label>
@@ -39,16 +40,18 @@
   <!-- EN: This is just the beginning. -->
   <EmbracedTheVoid.stages.embraced_the_void.description>Это только начало.</EmbracedTheVoid.stages.embraced_the_void.description>
   
+  <!-- Thought_Tale (ситуативная соц.), Label ИМЕНОВАННЫЙ: {PAWN}=держатель, {OTHERPAWN}=целитель. Субъект «вылечил меня» = OTHERPAWN -->
   <!-- EN: healed me -->
-  <HealedMe.stages.healed_me.label>{PAWN_gender ? вылечил : вылечила} меня</HealedMe.stages.healed_me.label>
+  <HealedMe.stages.healed_me.label>{OTHERPAWN_gender ? вылечил : вылечила} меня</HealedMe.stages.healed_me.label>
   
   <!-- EN: {0} rambling -->
   <HeardInhumanRambling.stages.rambling.label>{0}: бормотание</HeardInhumanRambling.stages.rambling.label>
   <!-- EN: {OTHERPAWN_nameDef} is talking nonsense. Is {OTHERPAWN_pronoun} insane? -->
   <HeardInhumanRambling.stages.rambling.description>{OTHERPAWN_nameDef} несёт какую-то бессвязную чушь. Неужели {OTHERPAWN_pronoun} {OTHERPAWN_gender ? лишился : лишилась} рассудка?</HeardInhumanRambling.stages.rambling.description>
   
+  <!-- Thought_Tale (ситуативная соц.), Label ИМЕНОВАННЫЙ: {PAWN}=держатель, {OTHERPAWN}=мутировавший. Субъект «мутировал мне руку» = OTHERPAWN -->
   <!-- EN: mutated my arm -->
-  <MutatedMyArm.stages.mutated_my_arm.label>{PAWN_gender ? мутировал : мутировала} мне руку</MutatedMyArm.stages.mutated_my_arm.label>
+  <MutatedMyArm.stages.mutated_my_arm.label>{OTHERPAWN_gender ? мутировал : мутировала} мне руку</MutatedMyArm.stages.mutated_my_arm.label>
   
   <!-- EN: obelisk abduction -->
   <ObeliskAbduction.stages.obelisk_abduction-0.label>похищение обелиском</ObeliskAbduction.stages.obelisk_abduction-0.label>
