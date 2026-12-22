@@ -256,14 +256,14 @@
     <li>mapContents->сотни мелких рисунков, на которых изображены [mapSubjectAdj_plural] [mapSubject]</li>
     <li>mapContents->быстрые наброски, на которых есть [mapSubjectAdj_plural] [mapSubject]</li>
     <li>mapContents->примечательные [mapSubject]. Самый длинный озаглавлен: «[AdjectiveBadass]!» и обведен красными чернилами</li>
-    <li>mapContents->обожженные края и размазанные линии. На главной карте изображены [mapSubjectAdj_plural][mapSubject], однако линии скрыты из-за пятен [stain_adj].</li>
+    <li>mapContents->обожженные края и размазанные линии. На главной карте изображены [mapSubjectAdj_plural] [mapSubject], однако линии скрыты из-за пятен [stain_adj].</li>
     <li>mapContents->новые диаграммы на каждой странице. Некоторые подробно раскрывают тему [mapSubject], отдельно выделены [mapSubjectAdj_plural] [mapSubject]</li>
     <li>mapContents->фантастических [mapSubject] и исторические [mapSubject]</li>
     <li>mapContents->десятки древних схем, на которых начертаны [mapSubjectAdj_plural] [mapSubject]</li>
     <li>mapContents->рисунки по теме. В центре большой [depiction], похожий на [Animal_gen], выполненный в стиле [artstyle_adj]</li>
     <li>mapContents->тысячи странных символов, многие из которых напоминают [mapSubject]. Самый распространенный символ выглядит как [Animal], нарисованный в стиле [artstyle_adj]</li>
     <li>mapContents->явные следы времени. Одна схема, нарисованная другой рукой, изображает древние [mapSubject] из [place]</li>
-    <li>mapContents->подробные схемы [place] [mapSubject] и их связь с тем, что называется [mapSubjectAdj_plural][mapSubject]</li>
+    <li>mapContents->подробные схемы [place] [mapSubject] и их связь с тем, что называется [mapSubjectAdj_plural] [mapSubject]</li>
     <li>mapContents->четыре больших эскиза [place] [mapSubject]</li>
     <li>mapContents->множество мелких схем. На одной из диаграмм написано «[place] [RomanNumeral]», она содержит подробный обзор [place] [mapSubject]</li>
     <li>mapContents->много мелких рисунков, на которых изображены [mapSubjectAdj_plural] [mapSubject] и [mapSubjectAdj_plural] [mapSubject]</li>
